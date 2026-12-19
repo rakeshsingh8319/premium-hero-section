@@ -53,3 +53,10 @@ url = "https://herosection.unitradein.com/api/proxy"
 subpath = "premium-hero-proxy"
 prefix = "apps"
 
+[network_access]
+allowed_sources = [
+  "https://fonts.googleapis.com",
+  "https://fonts.gstatic.com"
+]
+allowed_navigation_hosts = []
+
